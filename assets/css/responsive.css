@@ -1,0 +1,224 @@
+/* =============================
+   Responsive.css – Lamia's Portfolio
+   Fully mobile + tablet + desktop responsive
+============================= */
+
+/* Default reset for responsiveness */
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+/* =============================
+   Tablet Devices (max-width: 992px)
+============================= */
+@media (max-width: 992px) {
+
+  .container {
+    width: 90%;
+    margin: auto;
+  }
+
+  #nav .navbar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  #nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 0;
+  }
+
+  #banner img {
+    width: 80%;
+    margin: 20px auto;
+  }
+
+  #About .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #About img {
+    width: 70%;
+    margin-bottom: 20px;
+  }
+
+  #skills .row {
+    flex-direction: column;
+  }
+
+  #skills .col-lg-7,
+  #skills .col-lg-5 {
+    width: 100%;
+    text-align: center;
+  }
+
+  #project .row {
+    flex-direction: column;
+  }
+
+  #project .col-lg-4 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #blog .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #blog .col-lg-6 {
+    width: 100%;
+  }
+
+  #contact .row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #contact .col-lg-6 {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+}
+
+/* =============================
+   Mobile Devices (max-width: 768px)
+============================= */
+@media (max-width: 768px) {
+
+  h1, h2, h3, h4, h5 {
+    font-size: 90%;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  #nav .logo img {
+    width: 120px;
+  }
+
+  #nav ul {
+    display: none;
+  }
+
+  #banner {
+    padding: 40px 0;
+  }
+
+  #banner h2 {
+    font-size: 22px;
+  }
+
+  #banner img {
+    width: 90%;
+  }
+
+  #About h3 {
+    font-size: 20px;
+  }
+
+  #About p {
+    font-size: 14px;
+  }
+
+  #skills h2 {
+    font-size: 22px;
+  }
+
+  #skills p {
+    font-size: 14px;
+  }
+
+  #project h2 {
+    font-size: 22px;
+  }
+
+  #project img {
+    width: 100%;
+    height: auto;
+  }
+
+  #blog h2 {
+    font-size: 22px;
+  }
+
+  #blog img {
+    width: 100%;
+  }
+
+  #contact h2 {
+    font-size: 22px;
+  }
+
+  form input,
+  form textarea {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px 0;
+  }
+}
+
+/* =============================
+   Extra Small Devices (max-width: 480px)
+============================= */
+@media (max-width: 480px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    font-size: 18px;
+  }
+
+  p {
+    font-size: 13px;
+  }
+
+  #banner h4 {
+    font-size: 16px;
+  }
+
+  #banner h2 {
+    font-size: 20px;
+  }
+
+  #banner p {
+    padding: 0 10px;
+  }
+
+  #About img,
+  #skills img,
+  #project img,
+  #blog img {
+    width: 100%;
+  }
+
+  button,
+  a.btn {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
+/* =============================
+   Large Screens (min-width: 1200px)
+============================= */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
